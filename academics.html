@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academics - Edugrade</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <div class="top-bar-left">
+                        <span class="me-3"><i class="far fa-calendar-alt me-2"></i><span id="currentDate"></span></span>
+                        <span><i class="far fa-clock me-2"></i><span id="currentTime"></span></span>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="top-bar-right text-end">
+                        <span class="me-2">
+                            <i class="fas fa-envelope me-2"></i>
+                            <a href="#" class="top-bar-link">info@edugrade.edu</a>
+                        </span>
+                        <div class="social-icons d-inline-block">
+                            <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top main-navbar">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <div class="brand-logo-wrapper">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="brand-text ms-3">
+                    <h5 class="mb-0">EDUGRADE</h5>
+                    <small class="brand-tagline">Excellence in Education</small>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Events
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Upcoming Events</a></li>
+                            <li><a class="dropdown-item" href="#">Past Events</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">
+                            Courses
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="academics.html">All Courses</a></li>
+                            <li><a class="dropdown-item" href="#">Course Login</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Pages
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="admissions.html">Admissions</a></li>
+                            <li><a class="dropdown-item" href="#">Gallery</a></li>
+                            <li><a class="dropdown-item" href="#">FAQ</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+                <div class="navbar-actions d-flex align-items-center gap-2">
+                    <a href="admissions.html" class="btn btn-light btn-sm px-3">Enquiry Now</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header bg-primary text-white">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Academic Programs</h1>
+            <p class="lead">Comprehensive curriculum designed for student success</p>
+        </div>
+    </section>
+
+    <!-- Academic Overview -->
+    <section class="academic-overview py-5">
+        <div class="container">
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h2 class="display-5 fw-bold mb-4">Our Academic Excellence</h2>
+                    <p class="lead">At Excellence Academy, we offer a rigorous, well-rounded curriculum that prepares students for success in higher education and beyond.</p>
+                    <p>Our programs are designed to challenge students intellectually while providing the support they need to excel. We combine traditional academic subjects with innovative teaching methods, technology integration, and real-world applications.</p>
+                    <div class="row mt-4">
+                        <div class="col-6">
+                            <div class="stat-box">
+                                <h3 class="text-primary fw-bold">98%</h3>
+                                <p class="text-muted">College Acceptance Rate</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="stat-box">
+                                <h3 class="text-primary fw-bold">1240</h3>
+                                <p class="text-muted">Average SAT Score</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="img-placeholder bg-light d-flex align-items-center justify-content-center" style="height: 400px; border-radius: 10px;">
+                        <i class="fas fa-book-reader fa-5x text-primary"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs by Level -->
+    <section class="programs-level py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Programs by Level</h2>
+                <p class="lead text-muted">Tailored education for every stage of development</p>
+            </div>
+
+            <!-- Elementary School -->
+            <div class="program-section mb-5">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 mb-4 mb-lg-0">
+                        <div class="img-placeholder bg-primary text-white d-flex align-items-center justify-content-center" style="height: 300px; border-radius: 10px;">
+                            <i class="fas fa-child fa-5x"></i>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <h3 class="h2 mb-3">Elementary School (Grades K-5)</h3>
+                        <p class="lead">Building strong foundations for lifelong learning</p>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Core subjects: Language Arts, Mathematics, Science, Social Studies</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Specialized instruction in Art, Music, and Physical Education</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Reading intervention and enrichment programs</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Character education and social-emotional learning</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Technology integration starting in Kindergarten</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Middle School -->
+            <div class="program-section mb-5">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 mb-4 mb-lg-0 order-lg-2">
+                        <div class="img-placeholder bg-success text-white d-flex align-items-center justify-content-center" style="height: 300px; border-radius: 10px;">
+                            <i class="fas fa-user-graduate fa-5x"></i>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 order-lg-1">
+                        <h3 class="h2 mb-3">Middle School (Grades 6-8)</h3>
+                        <p class="lead">Developing critical thinkers and problem solvers</p>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> Advanced curriculum in all core subjects</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> Introduction to foreign languages (Spanish, French, Mandarin)</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> STEM programs and robotics club</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> Leadership development opportunities</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> Elective courses in arts, technology, and life skills</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- High School -->
+            <div class="program-section">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 mb-4 mb-lg-0">
+                        <div class="img-placeholder bg-info text-white d-flex align-items-center justify-content-center" style="height: 300px; border-radius: 10px;">
+                            <i class="fas fa-graduation-cap fa-5x"></i>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <h3 class="h2 mb-3">High School (Grades 9-12)</h3>
+                        <p class="lead">Preparing for college and career success</p>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="fas fa-check-circle text-info me-2"></i> 25+ Advanced Placement (AP) courses</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-info me-2"></i> Dual enrollment opportunities with local colleges</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-info me-2"></i> College and career counseling services</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-info me-2"></i> Honor societies and academic competitions</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-info me-2"></i> Internship and research opportunities</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Programs -->
+    <section class="special-programs py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Special Programs</h2>
+                <p class="lead text-muted">Enrichment opportunities for all students</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <div class="program-icon text-center mb-3">
+                                <i class="fas fa-brain fa-3x text-primary"></i>
+                            </div>
+                            <h4 class="card-title text-center mb-3">Gifted & Talented Program</h4>
+                            <p class="card-text">Advanced curriculum and enrichment activities for high-achieving students, including independent research projects and mentorship opportunities.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <div class="program-icon text-center mb-3">
+                                <i class="fas fa-hands-helping fa-3x text-success"></i>
+                            </div>
+                            <h4 class="card-title text-center mb-3">Learning Support Services</h4>
+                            <p class="card-text">Individualized support for students with diverse learning needs, including tutoring, accommodations, and specialized instruction.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <div class="program-icon text-center mb-3">
+                                <i class="fas fa-language fa-3x text-info"></i>
+                            </div>
+                            <h4 class="card-title text-center mb-3">English Language Learners</h4>
+                            <p class="card-text">Comprehensive ESL program supporting non-native English speakers with language acquisition and academic integration.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <div class="program-icon text-center mb-3">
+                                <i class="fas fa-robot fa-3x text-warning"></i>
+                            </div>
+                            <h4 class="card-title text-center mb-3">STEM Academy</h4>
+                            <p class="card-text">Intensive science, technology, engineering, and mathematics programs with hands-on projects, competitions, and industry partnerships.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <div class="program-icon text-center mb-3">
+                                <i class="fas fa-palette fa-3x text-danger"></i>
+                            </div>
+                            <h4 class="card-title text-center mb-3">Arts Program</h4>
+                            <p class="card-text">Comprehensive arts education including visual arts, music, theater, and dance with performance and exhibition opportunities.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <div class="program-icon text-center mb-3">
+                                <i class="fas fa-running fa-3x text-secondary"></i>
+                            </div>
+                            <h4 class="card-title text-center mb-3">Athletics Program</h4>
+                            <p class="card-text">Competitive sports teams and physical education programs promoting health, teamwork, and sportsmanship across 15+ sports.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Extracurricular Activities -->
+    <section class="extracurricular py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Extracurricular Activities</h2>
+                <p class="lead text-muted">Beyond the classroom learning</p>
+            </div>
+            <div class="row">
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="activity-category">
+                        <h4 class="mb-3"><i class="fas fa-flask text-primary me-2"></i> Academic Clubs</h4>
+                        <ul class="list-unstyled">
+                            <li class="mb-2">• Math Club</li>
+                            <li class="mb-2">• Science Olympiad</li>
+                            <li class="mb-2">• Debate Team</li>
+                            <li class="mb-2">• National Honor Society</li>
+                            <li class="mb-2">• Model United Nations</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="activity-category">
+                        <h4 class="mb-3"><i class="fas fa-music text-success me-2"></i> Arts & Culture</h4>
+                        <ul class="list-unstyled">
+                            <li class="mb-2">• Band & Orchestra</li>
+                            <li class="mb-2">• Choir</li>
+                            <li class="mb-2">• Drama Club</li>
+                            <li class="mb-2">• Art Club</li>
+                            <li class="mb-2">• Photography Club</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="activity-category">
+                        <h4 class="mb-3"><i class="fas fa-basketball-ball text-warning me-2"></i> Sports</h4>
+                        <ul class="list-unstyled">
+                            <li class="mb-2">• Basketball</li>
+                            <li class="mb-2">• Soccer</li>
+                            <li class="mb-2">• Swimming</li>
+                            <li class="mb-2">• Track & Field</li>
+                            <li class="mb-2">• Volleyball</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="activity-category">
+                        <h4 class="mb-3"><i class="fas fa-users text-info me-2"></i> Service & Leadership</h4>
+                        <ul class="list-unstyled">
+                            <li class="mb-2">• Student Government</li>
+                            <li class="mb-2">• Community Service Club</li>
+                            <li class="mb-2">• Environmental Club</li>
+                            <li class="mb-2">• Peer Mentoring</li>
+                            <li class="mb-2">• Yearbook Committee</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academic Calendar -->
+    <section class="academic-calendar py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Academic Calendar 2025-2026</h2>
+                <p class="lead text-muted">Important dates for the school year</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card border-primary">
+                        <div class="card-header bg-primary text-white">
+                            <h5 class="mb-0"><i class="far fa-calendar-alt me-2"></i> Fall Semester</h5>
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-unstyled mb-0">
+                                <li class="mb-3">
+                                    <strong>August 20, 2025</strong><br>
+                                    <span class="text-muted">First Day of School</span>
+                                </li>
+                                <li class="mb-3">
+                                    <strong>November 25-29, 2025</strong><br>
+                                    <span class="text-muted">Thanksgiving Break</span>
+                                </li>
+                                <li class="mb-3">
+                                    <strong>December 16, 2025</strong><br>
+                                    <span class="text-muted">End of Fall Semester</span>
+                                </li>
+                                <li>
+                                    <strong>December 19 - January 2</strong><br>
+                                    <span class="text-muted">Winter Break</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card border-success">
+                        <div class="card-header bg-success text-white">
+                            <h5 class="mb-0"><i class="far fa-calendar-alt me-2"></i> Spring Semester</h5>
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-unstyled mb-0">
+                                <li class="mb-3">
+                                    <strong>January 5, 2026</strong><br>
+                                    <span class="text-muted">Spring Semester Begins</span>
+                                </li>
+                                <li class="mb-3">
+                                    <strong>March 16-20, 2026</strong><br>
+                                    <span class="text-muted">Spring Break</span>
+                                </li>
+                                <li class="mb-3">
+                                    <strong>May 25, 2026</strong><br>
+                                    <span class="text-muted">Memorial Day (No School)</span>
+                                </li>
+                                <li>
+                                    <strong>June 5, 2026</strong><br>
+                                    <span class="text-muted">Last Day of School</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-modern">
+        <div class="footer-main">
+            <div class="container">
+                <div class="row g-4">
+                    <!-- About Column -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="footer-brand mb-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="footer-logo-wrapper">
+                                    <i class="fas fa-graduation-cap"></i>
+                                </div>
+                                <h4 class="ms-3 mb-0">EDUGRADE</h4>
+                            </div>
+                            <p class="footer-desc">Inspiring minds, building futures, and creating leaders since 1995. Excellence in education for every student.</p>
+                        </div>
+                        <div class="footer-social">
+                            <a href="#" class="footer-social-btn"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="footer-social-btn"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="footer-social-btn"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="footer-social-btn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="footer-social-btn"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Quick Links Column -->
+                    <div class="col-lg-2 col-md-6">
+                        <h5 class="footer-title">Quick Links</h5>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="academics.html">Academics</a></li>
+                            <li><a href="admissions.html">Admissions</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Resources Column -->
+                    <div class="col-lg-3 col-md-6">
+                        <h5 class="footer-title">Resources</h5>
+                        <ul class="footer-links">
+                            <li><a href="#">Academic Calendar</a></li>
+                            <li><a href="#">Student Portal</a></li>
+                            <li><a href="#">Parent Portal</a></li>
+                            <li><a href="#">Library Resources</a></li>
+                            <li><a href="#">Career Services</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Contact Column -->
+                    <div class="col-lg-3 col-md-6">
+                        <h5 class="footer-title">Contact Info</h5>
+                        <ul class="footer-contact">
+                            <li>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>123 Education Street<br>City, State 12345</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-phone"></i>
+                                <span>(555) 123-4567</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-envelope"></i>
+                                <span>info@edugrade.edu</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-4 text-center text-md-start mb-2 mb-md-0">
+                        <p class="mb-0">&copy; 2026 <strong>Edugrade</strong>. All Rights Reserved.</p>
+                    </div>
+                    <div class="col-md-4 text-center mb-2 mb-md-0">
+                        <p class="mb-0">Designed & Developed by <a href="https://rahulgupta.com.np/" target="_blank" rel="noopener noreferrer" class="developer-link">Rahul Gupta</a></p>
+                    </div>
+                    <div class="col-md-4 text-center text-md-end">
+                        <ul class="footer-bottom-links">
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

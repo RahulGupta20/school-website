@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Edugrade</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <div class="top-bar-left">
+                        <span class="me-3"><i class="far fa-calendar-alt me-2"></i><span id="currentDate"></span></span>
+                        <span><i class="far fa-clock me-2"></i><span id="currentTime"></span></span>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="top-bar-right text-end">
+                        <span class="me-2">
+                            <i class="fas fa-envelope me-2"></i>
+                            <a href="#" class="top-bar-link">info@edugrade.edu</a>
+                        </span>
+                        <div class="social-icons d-inline-block">
+                            <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top main-navbar">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <div class="brand-logo-wrapper">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="brand-text ms-3">
+                    <h5 class="mb-0">EDUGRADE</h5>
+                    <small class="brand-tagline">Excellence in Education</small>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Events
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Upcoming Events</a></li>
+                            <li><a class="dropdown-item" href="#">Past Events</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Courses
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="academics.html">All Courses</a></li>
+                            <li><a class="dropdown-item" href="#">Course Login</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Pages
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="admissions.html">Admissions</a></li>
+                            <li><a class="dropdown-item" href="#">Gallery</a></li>
+                            <li><a class="dropdown-item" href="#">FAQ</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+                <div class="navbar-actions d-flex align-items-center gap-2">
+                    <a href="admissions.html" class="btn btn-light btn-sm px-3">Enquiry Now</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header-modern">
+        <div class="page-header-overlay"></div>
+        <div class="container">
+            <div class="page-header-content">
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb-modern">
+                        <li class="breadcrumb-item"><a href="index.html"><i class="fas fa-home me-2"></i>Home</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">About Us</li>
+                    </ol>
+                </nav>
+                <h1 class="page-header-title">About Edugrade</h1>
+                <p class="page-header-subtitle">Discover our story, mission, and commitment to education excellence</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Story -->
+    <section class="our-story-section py-5 bg-white">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="story-image-wrapper">
+                        <div class="story-main-image">
+                            <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=600&q=80" alt="School Building" class="img-fluid rounded-3 shadow-lg">
+                        </div>
+                        <div class="story-badge">
+                            <div class="badge-content">
+                                <h3 class="mb-0">25+</h3>
+                                <p class="mb-0">Years of Excellence</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <span class="section-tag">Our Journey</span>
+                    <h2 class="section-title-modern mb-4">Empowering Students Since 2001</h2>
+                    <p class="section-text">Since 2001, Edugrade has been a beacon of educational excellence in our community, dedicated to nurturing young minds and shaping future leaders.</p>
+                    <p class="section-text">Founded with a vision to provide quality education that goes beyond textbooks, we've grown from a small institution to a thriving educational community serving over 2,500 students from diverse backgrounds.</p>
+                    <div class="story-features mt-4">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h6 class="mb-1">Innovative Teaching Methods</h6>
+                                <p class="text-muted mb-0 small">Modern approaches to inspire learning</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h6 class="mb-1">Holistic Development</h6>
+                                <p class="text-muted mb-0 small">Focus on academics, sports, and character</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission, Vision, Values -->
+    <section class="mission-vision-section py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="section-tag">Our Foundation</span>
+                <h2 class="section-title-modern mb-3">Mission, Vision & Values</h2>
+                <p class="text-muted">The guiding principles that drive everything we do</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="mvv-card">
+                        <div class="mvv-icon-wrapper">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h3 class="mvv-title">Our Mission</h3>
+                        <p class="mvv-text">To inspire and empower students to become lifelong learners, critical thinkers, and responsible global citizens through innovative education and character development.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="mvv-card mvv-card-featured">
+                        <div class="mvv-icon-wrapper">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3 class="mvv-title">Our Vision</h3>
+                        <p class="mvv-text">To be the leading educational institution recognized for academic excellence, innovative teaching methods, and nurturing compassionate leaders who make a positive impact on society.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="mvv-card">
+                        <div class="mvv-icon-wrapper">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3 class="mvv-title">Our Values</h3>
+                        <ul class="mvv-list">
+                            <li><i class="fas fa-check-circle me-2"></i>Excellence in all we do</li>
+                            <li><i class="fas fa-check-circle me-2"></i>Integrity and honesty</li>
+                            <li><i class="fas fa-check-circle me-2"></i>Respect and inclusivity</li>
+                            <li><i class="fas fa-check-circle me-2"></i>Innovation and creativity</li>
+                            <li><i class="fas fa-check-circle me-2"></i>Collaboration</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leadership Team -->
+    <section class="leadership-team-section py-5 bg-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="section-tag">Our Leaders</span>
+                <h2 class="section-title-modern mb-3">Leadership Team</h2>
+                <p class="text-muted">Meet the dedicated professionals guiding our school to excellence</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="team-card-modern">
+                        <div class="team-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80" alt="Dr. James Mitchell" class="team-image">
+                            <div class="team-overlay">
+                                <div class="team-social">
+                                    <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                                    <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="team-content">
+                            <h5 class="team-name">Dr. James Mitchell</h5>
+                            <p class="team-role">Principal</p>
+                            <p class="team-bio">25 years of educational leadership experience</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="team-card-modern">
+                        <div class="team-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80" alt="Dr. Sarah Thompson" class="team-image">
+                            <div class="team-overlay">
+                                <div class="team-social">
+                                    <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                                    <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="team-content">
+                            <h5 class="team-name">Dr. Sarah Thompson</h5>
+                            <p class="team-role">Vice Principal</p>
+                            <p class="team-bio">Academic programs and curriculum expert</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="team-card-modern">
+                        <div class="team-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?w=400&q=80" alt="Robert Anderson" class="team-image">
+                            <div class="team-overlay">
+                                <div class="team-social">
+                                    <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                                    <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="team-content">
+                            <h5 class="team-name">Robert Anderson</h5>
+                            <p class="team-role">Academic Director</p>
+                            <p class="team-bio">Strategic planning and best practices</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="team-card-modern">
+                        <div class="team-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=80" alt="Lisa Martinez" class="team-image">
+                            <div class="team-overlay">
+                                <div class="team-social">
+                                    <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                                    <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="team-content">
+                            <h5 class="team-name">Lisa Martinez</h5>
+                            <p class="team-role">Student Affairs Director</p>
+                            <p class="team-bio">Student welfare and counseling specialist</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accreditations -->
+    <section class="accreditations py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Accreditations & Recognition</h2>
+                <p class="lead text-muted">Our commitment to quality education is recognized nationally</p>
+            </div>
+            <div class="row g-4 align-items-center">
+                <div class="col-md-3 text-center">
+                    <div class="accreditation-box p-4">
+                        <i class="fas fa-certificate fa-3x text-primary mb-3"></i>
+                        <p class="fw-bold">National Accreditation</p>
+                    </div>
+                </div>
+                <div class="col-md-3 text-center">
+                    <div class="accreditation-box p-4">
+                        <i class="fas fa-award fa-3x text-success mb-3"></i>
+                        <p class="fw-bold">Blue Ribbon School</p>
+                    </div>
+                </div>
+                <div class="col-md-3 text-center">
+                    <div class="accreditation-box p-4">
+                        <i class="fas fa-star fa-3x text-warning mb-3"></i>
+                        <p class="fw-bold">Top 100 Schools</p>
+                    </div>
+                </div>
+                <div class="col-md-3 text-center">
+                    <div class="accreditation-box p-4">
+                        <i class="fas fa-trophy fa-3x text-danger mb-3"></i>
+                        <p class="fw-bold">Excellence Award 2025</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Facilities Section -->
+    <section class="facilities-section py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="section-tag">Infrastructure</span>
+                <h2 class="section-title-modern mb-3">Our Facilities</h2>
+                <p class="text-muted">State-of-the-art infrastructure for optimal learning experience</p>
+            </div>
+
+            <div id="facilitiesCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row g-4">
+                            <div class="col-lg-3 col-md-6">
+                                <div class="facility-card">
+                                    <div class="facility-image">
+                                        <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=600&q=80" alt="Biology Lab" class="img-fluid">
+                                    </div>
+                                    <div class="facility-title">
+                                        <h5>Biology Lab</h5>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-6">
+                                <div class="facility-card">
+                                    <div class="facility-image">
+                                        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600&q=80" alt="Chemistry Lab" class="img-fluid">
+                                    </div>
+                                    <div class="facility-title">
+                                        <h5>Chemistry Lab</h5>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-6">
+                                <div class="facility-card">
+                                    <div class="facility-image">
+                                        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=600&q=80" alt="Physics Lab" class="img-fluid">
+                                    </div>
+                                    <div class="facility-title">
+                                        <h5>Physics Lab</h5>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-6">
+                                <div class="facility-card">
+                                    <div class="facility-image">
+                                        <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?w=600&q=80" alt="Computer Lab" class="img-fluid">
+                                    </div>
+                                    <div class="facility-title">
+                                        <h5>Computer Lab</h5>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row g-4">
+                            <div class="col-lg-3 col-md-6">
+                                <div class="facility-card">
+                                    <div class="facility-image">
+                                        <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=600&q=80" alt="Library" class="img-fluid">
+                                    </div>
+                                    <div class="facility-title">
+                                        <h5>Library</h5>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-6">
+                                <div class="facility-card">
+                                    <div class="facility-image">
+                                        <img src="https://images.unsplash.com/photo-1576495199011-eb94736d05d6?w=600&q=80" alt="Sports Ground" class="img-fluid">
+                                    </div>
+                                    <div class="facility-title">
+                                        <h5>Sports Ground</h5>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-6">
+                                <div class="facility-card">
+                                    <div class="facility-image">
+                                        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&q=80" alt="Auditorium" class="img-fluid">
+                                    </div>
+                                    <div class="facility-title">
+                                        <h5>Auditorium</h5>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-6">
+                                <div class="facility-card">
+                                    <div class="facility-image">
+                                        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=600&q=80" alt="Cafeteria" class="img-fluid">
+                                    </div>
+                                    <div class="facility-title">
+                                        <h5>Cafeteria</h5>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Custom Navigation -->
+                <div class="facilities-navigation">
+                    <button class="facilities-nav-btn prev-btn" type="button" data-bs-target="#facilitiesCarousel" data-bs-slide="prev">
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                    <div class="carousel-indicators position-static mt-4">
+                        <button type="button" data-bs-target="#facilitiesCarousel" data-bs-slide-to="0" class="active"></button>
+                        <button type="button" data-bs-target="#facilitiesCarousel" data-bs-slide-to="1"></button>
+                    </div>
+                    <button class="facilities-nav-btn next-btn" type="button" data-bs-target="#facilitiesCarousel" data-bs-slide="next">
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-modern">
+        <div class="footer-main">
+            <div class="container">
+                <div class="row g-4">
+                    <!-- About Section -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="footer-brand mb-4">
+                            <div class="brand-logo-wrapper">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="brand-text ms-3">
+                                <h4 class="mb-0">EDUGRADE</h4>
+                                <small>Excellence in Education</small>
+                            </div>
+                        </div>
+                        <p class="footer-desc">Nurturing young minds and creating a lifelong love of learning since 2001. We are committed to providing quality education and holistic development.</p>
+                        <div class="footer-social">
+                            <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-btn"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-btn"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="col-lg-2 col-md-6">
+                        <h5 class="footer-title">Quick Links</h5>
+                        <ul class="footer-links">
+                            <li><a href="index.html"><i class="fas fa-chevron-right me-2"></i>Home</a></li>
+                            <li><a href="about.html"><i class="fas fa-chevron-right me-2"></i>About Us</a></li>
+                            <li><a href="academics.html"><i class="fas fa-chevron-right me-2"></i>Academics</a></li>
+                            <li><a href="admissions.html"><i class="fas fa-chevron-right me-2"></i>Admissions</a></li>
+                            <li><a href="contact.html"><i class="fas fa-chevron-right me-2"></i>Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Resources -->
+                    <div class="col-lg-3 col-md-6">
+                        <h5 class="footer-title">Resources</h5>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-chevron-right me-2"></i>Academic Calendar</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right me-2"></i>Digital Library</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right me-2"></i>Student Portal</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right me-2"></i>Parent Resources</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right me-2"></i>Career Opportunities</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="col-lg-3 col-md-6">
+                        <h5 class="footer-title">Contact Info</h5>
+                        <ul class="footer-contact">
+                            <li>
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <span>123 Education Street,<br>Learning City, ST 12345</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <span>+1 (555) 123-4567</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <span>info@edugrade.edu</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="contact-icon">
+                                    <i class="far fa-clock"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <span>Mon - Fri: 8:00 AM - 4:00 PM</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-4 text-center text-md-start mb-2 mb-md-0">
+                        <p class="mb-0">&copy; 2026 <strong>Edugrade</strong>. All Rights Reserved.</p>
+                    </div>
+                    <div class="col-md-4 text-center mb-2 mb-md-0">
+                        <p class="mb-0">Designed & Developed by <a href="https://rahulgupta.com.np/" target="_blank" rel="noopener noreferrer" class="developer-link">Rahul Gupta</a></p>
+                    </div>
+                    <div class="col-md-4 text-center text-md-end">
+                        <ul class="footer-bottom-links">
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

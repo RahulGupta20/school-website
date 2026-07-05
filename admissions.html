@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissions - Edugrade</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <div class="top-bar-left">
+                        <span class="me-3"><i class="far fa-calendar-alt me-2"></i><span id="currentDate"></span></span>
+                        <span><i class="far fa-clock me-2"></i><span id="currentTime"></span></span>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="top-bar-right text-end">
+                        <span class="me-2">
+                            <i class="fas fa-envelope me-2"></i>
+                            <a href="#" class="top-bar-link">info@edugrade.edu</a>
+                        </span>
+                        <div class="social-icons d-inline-block">
+                            <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top main-navbar">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <div class="brand-logo-wrapper">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="brand-text ms-3">
+                    <h5 class="mb-0">EDUGRADE</h5>
+                    <small class="brand-tagline">Excellence in Education</small>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Events
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Upcoming Events</a></li>
+                            <li><a class="dropdown-item" href="#">Past Events</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Courses
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="academics.html">All Courses</a></li>
+                            <li><a class="dropdown-item" href="#">Course Login</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">
+                            Pages
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="admissions.html">Admissions</a></li>
+                            <li><a class="dropdown-item" href="#">Gallery</a></li>
+                            <li><a class="dropdown-item" href="#">FAQ</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+                <div class="navbar-actions d-flex align-items-center gap-2">
+                    <a href="admissions.html" class="btn btn-light btn-sm px-3">Enquiry Now</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header-modern">
+        <div class="page-header-overlay"></div>
+        <div class="container">
+            <div class="page-header-content">
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb-modern">
+                        <li class="breadcrumb-item"><a href="index.html"><i class="fas fa-home me-2"></i>Home</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Admissions</li>
+                    </ol>
+                </nav>
+                <h1 class="page-header-title">Admissions</h1>
+                <p class="page-header-subtitle">Join the Edugrade family and begin your journey to excellence</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admission Process -->
+    <section class="admission-process py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Admission Process</h2>
+                <p class="lead text-muted">Simple steps to join our school community</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="step-card text-center h-100">
+                        <div class="step-number bg-primary text-white mx-auto mb-3">1</div>
+                        <div class="step-icon mb-3">
+                            <i class="fas fa-clipboard-list fa-3x text-primary"></i>
+                        </div>
+                        <h4>Submit Application</h4>
+                        <p class="text-muted">Complete our online application form with all required information and documents.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="step-card text-center h-100">
+                        <div class="step-number bg-success text-white mx-auto mb-3">2</div>
+                        <div class="step-icon mb-3">
+                            <i class="fas fa-file-alt fa-3x text-success"></i>
+                        </div>
+                        <h4>Document Review</h4>
+                        <p class="text-muted">Our admissions team reviews transcripts, test scores, and recommendations.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="step-card text-center h-100">
+                        <div class="step-number bg-info text-white mx-auto mb-3">3</div>
+                        <div class="step-icon mb-3">
+                            <i class="fas fa-comments fa-3x text-info"></i>
+                        </div>
+                        <h4>Interview & Assessment</h4>
+                        <p class="text-muted">Schedule an interview and assessment to learn more about the student.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="step-card text-center h-100">
+                        <div class="step-number bg-warning text-white mx-auto mb-3">4</div>
+                        <div class="step-icon mb-3">
+                            <i class="fas fa-check-circle fa-3x text-warning"></i>
+                        </div>
+                        <h4>Decision & Enrollment</h4>
+                        <p class="text-muted">Receive admission decision and complete enrollment for the upcoming year.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Form -->
+    <section class="application-form py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card border-0 shadow">
+                        <div class="card-body p-5">
+                            <div class="text-center mb-4">
+                                <h2 class="display-6 fw-bold">Application Form</h2>
+                                <p class="text-muted">Fill out the form below to begin your application</p>
+                            </div>
+                            <form id="admissionForm">
+                                <!-- Student Information -->
+                                <h4 class="mb-3">Student Information</h4>
+                                <div class="row g-3 mb-4">
+                                    <div class="col-md-6">
+                                        <label for="firstName" class="form-label">First Name <span class="text-danger">*</span></label>
+                                        <input type="text" class="form-control" id="firstName" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="lastName" class="form-label">Last Name <span class="text-danger">*</span></label>
+                                        <input type="text" class="form-control" id="lastName" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="dob" class="form-label">Date of Birth <span class="text-danger">*</span></label>
+                                        <input type="date" class="form-control" id="dob" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="grade" class="form-label">Grade Applying For <span class="text-danger">*</span></label>
+                                        <select class="form-select" id="grade" required>
+                                            <option value="">Select Grade</option>
+                                            <option value="K">Kindergarten</option>
+                                            <option value="1">Grade 1</option>
+                                            <option value="2">Grade 2</option>
+                                            <option value="3">Grade 3</option>
+                                            <option value="4">Grade 4</option>
+                                            <option value="5">Grade 5</option>
+                                            <option value="6">Grade 6</option>
+                                            <option value="7">Grade 7</option>
+                                            <option value="8">Grade 8</option>
+                                            <option value="9">Grade 9</option>
+                                            <option value="10">Grade 10</option>
+                                            <option value="11">Grade 11</option>
+                                            <option value="12">Grade 12</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="currentSchool" class="form-label">Current School</label>
+                                        <input type="text" class="form-control" id="currentSchool">
+                                    </div>
+                                </div>
+
+                                <!-- Parent/Guardian Information -->
+                                <h4 class="mb-3">Parent/Guardian Information</h4>
+                                <div class="row g-3 mb-4">
+                                    <div class="col-md-6">
+                                        <label for="parentFirstName" class="form-label">First Name <span class="text-danger">*</span></label>
+                                        <input type="text" class="form-control" id="parentFirstName" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="parentLastName" class="form-label">Last Name <span class="text-danger">*</span></label>
+                                        <input type="text" class="form-control" id="parentLastName" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="email" class="form-label">Email Address <span class="text-danger">*</span></label>
+                                        <input type="email" class="form-control" id="email" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="phone" class="form-label">Phone Number <span class="text-danger">*</span></label>
+                                        <input type="tel" class="form-control" id="phone" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="address" class="form-label">Home Address <span class="text-danger">*</span></label>
+                                        <input type="text" class="form-control" id="address" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="city" class="form-label">City <span class="text-danger">*</span></label>
+                                        <input type="text" class="form-control" id="city" required>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <label for="state" class="form-label">State <span class="text-danger">*</span></label>
+                                        <input type="text" class="form-control" id="state" required>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <label for="zip" class="form-label">ZIP Code <span class="text-danger">*</span></label>
+                                        <input type="text" class="form-control" id="zip" required>
+                                    </div>
+                                </div>
+
+                                <!-- Additional Information -->
+                                <h4 class="mb-3">Additional Information</h4>
+                                <div class="row g-3 mb-4">
+                                    <div class="col-12">
+                                        <label for="interests" class="form-label">Student Interests & Hobbies</label>
+                                        <textarea class="form-control" id="interests" rows="3"></textarea>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="whyApply" class="form-label">Why do you want to join Excellence Academy?</label>
+                                        <textarea class="form-control" id="whyApply" rows="3"></textarea>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="tourDate" class="form-label">Preferred Campus Tour Date</label>
+                                        <input type="date" class="form-control" id="tourDate">
+                                    </div>
+                                </div>
+
+                                <div class="form-check mb-4">
+                                    <input class="form-check-input" type="checkbox" id="agreeTerms" required>
+                                    <label class="form-check-label" for="agreeTerms">
+                                        I agree to the terms and conditions and consent to the processing of my application. <span class="text-danger">*</span>
+                                    </label>
+                                </div>
+
+                                <div class="d-grid gap-2">
+                                    <button type="submit" class="btn btn-primary btn-lg">Submit Application</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Important Dates -->
+    <section class="important-dates py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Important Admission Dates</h2>
+                <p class="lead text-muted">Key deadlines for the 2026-2027 academic year</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card date-card text-center h-100 border-primary">
+                        <div class="card-body">
+                            <div class="date-icon mb-3">
+                                <i class="far fa-calendar text-primary fa-3x"></i>
+                            </div>
+                            <h5 class="card-title">Application Opens</h5>
+                            <p class="h4 text-primary mb-0">October 1, 2025</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card date-card text-center h-100 border-success">
+                        <div class="card-body">
+                            <div class="date-icon mb-3">
+                                <i class="far fa-calendar-check text-success fa-3x"></i>
+                            </div>
+                            <h5 class="card-title">Early Decision</h5>
+                            <p class="h4 text-success mb-0">January 15, 2026</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card date-card text-center h-100 border-warning">
+                        <div class="card-body">
+                            <div class="date-icon mb-3">
+                                <i class="far fa-calendar-times text-warning fa-3x"></i>
+                            </div>
+                            <h5 class="card-title">Regular Decision</h5>
+                            <p class="h4 text-warning mb-0">March 1, 2026</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card date-card text-center h-100 border-info">
+                        <div class="card-body">
+                            <div class="date-icon mb-3">
+                                <i class="far fa-calendar-alt text-info fa-3x"></i>
+                            </div>
+                            <h5 class="card-title">Enrollment Deadline</h5>
+                            <p class="h4 text-info mb-0">May 1, 2026</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tuition & Financial Aid -->
+    <section class="tuition py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Tuition & Financial Aid</h2>
+                <p class="lead text-muted">Investing in your child's future</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <h3 class="mb-4"><i class="fas fa-dollar-sign text-primary me-2"></i> Tuition Rates 2025-2026</h3>
+                            <div class="table-responsive">
+                                <table class="table">
+                                    <tbody>
+                                        <tr>
+                                            <td><strong>Kindergarten - Grade 5</strong></td>
+                                            <td class="text-end"><strong>$12,500/year</strong></td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Grade 6 - Grade 8</strong></td>
+                                            <td class="text-end"><strong>$14,500/year</strong></td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Grade 9 - Grade 12</strong></td>
+                                            <td class="text-end"><strong>$16,500/year</strong></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <div class="mt-3">
+                                <p class="text-muted small mb-0">* Tuition includes instructional materials, technology fees, and most extracurricular activities</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <h3 class="mb-4"><i class="fas fa-hand-holding-usd text-success me-2"></i> Financial Aid</h3>
+                            <p>Excellence Academy is committed to making quality education accessible to all deserving students.</p>
+                            <ul class="list-unstyled">
+                                <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i> Need-based financial aid available</li>
+                                <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i> Merit scholarships for exceptional students</li>
+                                <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i> Sibling discounts: 10% for second child, 15% for third+</li>
+                                <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i> Flexible payment plans available</li>
+                                <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i> Over $2 million in aid distributed annually</li>
+                            </ul>
+                            <a href="contact.html" class="btn btn-success">Apply for Financial Aid</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQs -->
+    <section class="faqs py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Frequently Asked Questions</h2>
+                <p class="lead text-muted">Common questions about the admission process</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    What is the student-teacher ratio?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Excellence Academy maintains an average student-teacher ratio of 15:1, ensuring personalized attention and support for every student.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    Do you offer transportation services?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes, we offer bus transportation to and from school for students living within a 20-mile radius. Additional fees apply.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    What documents are required for admission?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Required documents include: birth certificate, immunization records, previous school transcripts, standardized test scores (if applicable), and two teacher recommendations.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    Can we schedule a campus tour?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Absolutely! We encourage prospective families to visit our campus. You can schedule a tour through our contact page or by calling our admissions office at (555) 123-4567.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                                    What is your admission decision timeline?
+                                </button>
+                            </h2>
+                            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Early decision applicants receive notifications by February 1st. Regular decision applicants are notified by April 1st. We strive to make the process as transparent and timely as possible.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section py-5 bg-primary text-white">
+        <div class="container text-center">
+            <h2 class="display-5 fw-bold mb-4">Have Questions?</h2>
+            <p class="lead mb-4">Our admissions team is here to help you through every step of the process</p>
+            <a href="contact.html" class="btn btn-light btn-lg me-3">Contact Admissions</a>
+            <a href="#" class="btn btn-outline-light btn-lg">Download Brochure</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-modern">
+        <div class="footer-main">
+            <div class="container">
+                <div class="row g-4">
+                    <!-- About Column -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="footer-brand mb-4">
+                            <div class="brand-logo-wrapper">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="brand-text ms-3">
+                                <h4 class="mb-0">EDUGRADE</h4>
+                                <small>Excellence in Education</small>
+                            </div>
+                        </div>
+                        <p class="footer-desc">Nurturing young minds and creating a lifelong love of learning since 2001. We are committed to providing quality education and holistic development.</p>
+                        <div class="footer-social">
+                            <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-btn"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-btn"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="col-lg-2 col-md-6">
+                        <h5 class="footer-title">Quick Links</h5>
+                        <ul class="footer-links">
+                            <li><a href="index.html"><i class="fas fa-chevron-right me-2"></i>Home</a></li>
+                            <li><a href="about.html"><i class="fas fa-chevron-right me-2"></i>About Us</a></li>
+                            <li><a href="academics.html"><i class="fas fa-chevron-right me-2"></i>Academics</a></li>
+                            <li><a href="admissions.html"><i class="fas fa-chevron-right me-2"></i>Admissions</a></li>
+                            <li><a href="contact.html"><i class="fas fa-chevron-right me-2"></i>Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Resources -->
+                    <div class="col-lg-3 col-md-6">
+                        <h5 class="footer-title">Resources</h5>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-chevron-right me-2"></i>Academic Calendar</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right me-2"></i>Digital Library</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right me-2"></i>Student Portal</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right me-2"></i>Parent Resources</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right me-2"></i>Career Opportunities</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="col-lg-3 col-md-6">
+                        <h5 class="footer-title">Contact Info</h5>
+                        <ul class="footer-contact">
+                            <li>
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <span>123 Education Street,<br>Learning City, ST 12345</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <span>+1 (555) 123-4567</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <span>info@edugrade.edu</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="contact-icon">
+                                    <i class="far fa-clock"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <span>Mon - Fri: 8:00 AM - 4:00 PM</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-4 text-center text-md-start mb-2 mb-md-0">
+                        <p class="mb-0">&copy; 2026 <strong>Edugrade</strong>. All Rights Reserved.</p>
+                    </div>
+                    <div class="col-md-4 text-center mb-2 mb-md-0">
+                        <p class="mb-0">Designed & Developed by <a href="https://rahulgupta.com.np/" target="_blank" rel="noopener noreferrer" class="developer-link">Rahul Gupta</a></p>
+                    </div>
+                    <div class="col-md-4 text-center text-md-end">
+                        <ul class="footer-bottom-links">
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
